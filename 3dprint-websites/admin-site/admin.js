@@ -1,0 +1,1 @@
+const orders=JSON.parse(localStorage.getItem('requests'))||[];const ordersDiv=document.getElementById('orders');orders.forEach(order=>{ordersDiv.innerHTML+=`<div class="order"><img src="${order.image}" width="200"><h2>${order.name}</h2><p>${order.description}</p><button onclick="alert('Accepted')">Accept</button><button onclick="alert('Declined')">Decline</button></div>`;});
